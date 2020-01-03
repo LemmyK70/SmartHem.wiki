@@ -1,0 +1,9 @@
+Följande saker ska jag undersöka:
+* Installera rdp (motsvarande)
+* Tweaka UI i Lovelace [HACS](https://hacs.xyz/)
+* Ansluta mobila enheter till HA, även utanför WiFi
+* Skapa enkelt flöde med Nod Red - push notis till mobilen när tempen i badtunnan går under 35 grader.
+* Möjliga use-case med trådfri, kopplat till presence dection?
+* Röststyrning med google home
+* Titta på vad man kan göra ytterligare med PI.en
+
