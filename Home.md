@@ -1,4 +1,4 @@
-# Följande saker ska jag undersöka:
+### Följande saker ska jag undersöka:
 * Installera rdp (motsvarande)
 * Tweaka UI i Lovelace [HACS](https://hacs.xyz/)
 * Möjliga use-case med trådfri, kopplat till presence dection? Sun?
