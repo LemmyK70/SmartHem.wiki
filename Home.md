@@ -1,4 +1,4 @@
-Följande saker ska jag undersöka:
+# Följande saker ska jag undersöka:
 * Installera rdp (motsvarande)
 * Tweaka UI i Lovelace [HACS](https://hacs.xyz/)
 * Möjliga use-case med trådfri, kopplat till presence dection? Sun?
@@ -13,4 +13,5 @@ Följande saker ska jag undersöka:
 ***
 
 _* Ansluta mobila enheter till HA, även utanför WiFi_
+
 _* Skapa enkelt flöde med Nod Red - push notis till mobilen när tempen i badtunnan går under 35 grader._
