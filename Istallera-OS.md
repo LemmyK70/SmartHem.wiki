@@ -60,6 +60,7 @@ Slå av sudo-lösenordskontroll för den nya användaren:
 sudo nano /etc/sudoers.d/010_pi-nopasswd
 
 Ändra från
+
 `pi`
 
 till
@@ -72,15 +73,15 @@ Byt namn på sudo-filen från pi till nyttnamn:
 
 `sudo mv /etc/sudoers.d/010_pi-nopasswd /etc/sudoers.d/010_haadmin-nopasswd`
 
-Kolla och ev. ändra värdnamn (host name) från raspberrypi till valfritt:
+Kolla och ev. ändra värdnamn (host name) från raspberrypi till valfritt (raden 127.0.1.1):
 
 `Sudo nano /etc/hosts`
 
+Avsluta med [ctrl]q
 
-* Installera Docker, HassIO, (PIHole) och Portainer via [IOTStack](https://github.com/gcgarner/IOTstack/wiki/Getting-Started)
-* Kolla i portainer att alla containrar går igång
-* Logga in i home assistant (192.168.1.230:8123)
-* Logga in i routern och tilldela fast ip till PI:en
-* Installera Hass.io-tilläggen configuratior, node red och duckdns
-* Regga domän på duckdns (hanterar https-inlogg, extern anslutning och mobil-appen.
-* Port-forward i routern mot PI:en. Port 443 exponeras utåt 8123 inåt.
+Ersätt det gamla värdnamnet med det nya:
+
+`sudo /etc/init.d/hostname.sh`
+
+(lite osäker på det sista kommandot..)
+Avsluta och starta om PI:en
